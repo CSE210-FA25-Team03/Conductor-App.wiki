@@ -27,7 +27,7 @@ Section 4: Student
 
 >> Team Task Tracker (task assigned to student should be bolded
 
->Meeting Notes
+>>Meeting Notes
 
 >> Weekly Evaluation (only visible to that student, and team leads and staff)
 
