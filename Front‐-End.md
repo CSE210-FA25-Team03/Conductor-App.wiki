@@ -1,33 +1,76 @@
-Section 1: Prof
-> Front End:  Yueqi Wu, Peter
->> Team Card in Staff Dashboard (field number 31-35 in current wirefram)
+## Section 1: Prof
 
->> Class Directory [ EDIT ACCESS] (36- 48) (#39 is an future feature)
+Front End:  Yueqi Wu, Peter
 
-Section 2: TA
-> Front End:  Audria, Andrew
->> Team Card in Staff Dashboard (field number 31-35 in current wirefram)
+Back End: Sriraksha 
 
->> Class Directory [ EDIT ACCESS] (36- 48) (#39 is an future feature)
+Integrated Back & Front End: Abhishek
 
-Section 3: Team Leader
-> Front End: Gabrielle, Audria 
+Data Manager: Abhishek
 
->> Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
+>⬜ Team Card in Staff Dashboard (field number 31-35 in current wirefram) 
+>>Peter
 
->> Team Task Tracker (task assigned to student should be bolded)
+>🗂️✍️ Class Directory [ EDIT ACCESS] (36- 48) (#39 is an future feature)
+>>Yueqi, Audria
 
->> Meeting Notes 
+>✅✍️  Evaluation Journal [EDIT] 
+>>Andrew
 
->> Weekly Evaluation (only visible to that student, and team leads and staff)
+## Section 2: TA
 
-Section 4: Student
-> Front End: Aditya, Peter
->> Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
+Front End:  Audria, Andrew
 
->> Team Task Tracker (task assigned to student should be bolded
+Back End: Tongfei
 
->>Meeting Notes
+Integrated Back & Front End: Andrew
 
->> Weekly Evaluation (only visible to that student, and team leads and staff)
+Data Manager: Sriraksha 
+
+> ⬜Team Card in Staff Dashboard (field number 31-35 in current wirefram)
+>>Peter
+
+> 🗂️✍️ Class Directory [ EDIT ACCESS] (36- 48) (#39 is an future feature)
+>>Yueqi, Audria
+
+>✅✍️  Evaluation Journal [EDIT] 
+>>Andrew
+
+## Section 3: Team Leader
+
+Front End: Gabrielle, Audria 
+
+Back End: Rui, Hanis
+
+Integrated Back & Front End: Hanis
+
+Data Manager: Rui 
+
+> 🗂️👀  Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
+
+>🧍🧍‍♀️🫵Team Task Tracker (task assigned to student should be bolded)
+
+>📝Meeting Notes 
+
+>✅👀  Weekly Evaluation (only visible to that student, and team leads and staff)
+
+>✅✍️  Evaluation Journal [EDIT] 
+
+## Section 4: Student
+
+Front End: Aditya, Peter
+
+Back End: Yuting, Bobby
+
+Integrated Back & Front End: Yuting
+
+Data Manager: Bobby
+
+>🗂️👀 Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
+
+>🧍🧍‍♀️🫵Team Task Tracker (task assigned to student should be bolded
+
+>📝Meeting Notes
+
+>✅👀Weekly Evaluation (only visible to that student, and team leads and staff)
 
