@@ -12,6 +12,7 @@ Section 2: TA
 
 Section 3: Team Leader
 > Front End: Gabrielle, Audria 
+
 >> Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
 
 >> Team Task Tracker (task assigned to student should be bolded)
