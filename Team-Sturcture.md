@@ -10,21 +10,21 @@ Data Manager: Abhishek
 
 >⬜ Team Card in Staff Dashboard (field number 31-35 in current wirefram) 
 
->>Peter
+>> Front End: Peter
 
->> Tongfei,
+>> Back End: Tongfei
 
 >🗂️✍️ Class Directory [ EDIT ACCESS] (36- 48) (#39 is an future feature)
 
->>Yueqi, Audria
+>> Front End: Yueqi, Audria
 
->Raksha
+>> Back End: Raksha
 
 >✅✍️  Evaluation Journal [EDIT] 
 
->>Andrew
+>> Front End: Andrew
 
->>Abhishek
+>> Back End: Abhishek
 
 ## Section 2: TA
 
@@ -38,21 +38,21 @@ Data Manager: Sriraksha
 
 > ⬜Team Card in Staff Dashboard (field number 31-35 in current wirefram)
 
->>Peter
+>>Front End: Peter
 
->>Tongfei, Yuting
+>>Back End: Tongfei, Yuting
 
 > 🗂️✍️ Class Directory [ EDIT ACCESS] (36- 48) (#39 is an future feature)
 
->>Yueqi, Audria
+>> Front End: Yueqi, Audria
 
->Raksha
+>> Back End: Raksha
 
 >✅✍️  Evaluation Journal [EDIT] 
 
->>Andrew
+>> Front End: Andrew
 
->Abhishek
+>> Back End: Abhishek
 
 ## Section 3: Team Leader
 
@@ -66,31 +66,32 @@ Data Manager: Rui
 
 > 🗂️👀  Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
 
->> Audria
+>> Front End: Audria
 
->> Rui
+>> Back End: Rui
 
 
 >🧍🧍‍♀️🫵Team Task Tracker (task assigned to student should be bolded)
 
->>Gabrielle
+>> Front End: Gabrielle
 
->> Hanis
+>> back End: Hanis
+
 
 >📝Meeting Notes 
 
->> Peter
+>> Front End: Peter
 
->>Bobby
+>> Back End: Bobby
 
 
 >✅👀  Weekly Evaluation (only visible to that student, and team leads and staff)
 
->>Aditya
+>> Front End: Aditya
 
 >✅✍️  Evaluation Journal [EDIT] 
 
->> Gabrielle, Audria
+>> Front End: Gabrielle, Audria
 
 ## Section 4: Student
 
@@ -104,21 +105,21 @@ Data Manager: Bobby
 
 >🗂️👀 Class Directory [ VIEW ACCESS] (36- 48) (BUT NOT #45) (#39 is an future feature)
 
->> Audria
+>> Front End: Audria
 
->>Rui
+>> Back End: Rui
 
 >🧍🧍‍♀️🫵Team Task Tracker (task assigned to student should be bolded
 
->>Gabrielle
+>> Front End: Gabrielle
 
->>Hanis
+>>Back End: Hanis
 
 >📝Meeting Notes
 
->> Peter
+>> Front End: Peter
 
->>Bobby
+>> Back End: Bobby
 
 >✅👀Weekly Evaluation (only visible to that student, and team leads and staff)
 
