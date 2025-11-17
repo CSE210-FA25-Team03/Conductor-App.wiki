@@ -124,3 +124,12 @@ Data Manager: Bobby
 
 >>Aditya
 
+
+Breakout Rooms (by features):
+
+Team Card: Peter, Tonfei, Yuting
+Class Directory: Yeuqi, Audria, Raksha
+Evaluation Journal: Andrew, Abishek, Gabrielle, Audria
+Weekly Evaluation: Aditya, 
+Teams Task Tracker: Gabrielle, Hanis
+Meeting Notes: Peter, Bobby
