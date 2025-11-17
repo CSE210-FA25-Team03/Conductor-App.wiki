@@ -78,7 +78,7 @@ Data Manager: Rui
 >> back End: Hanis
 
 
->📝Meeting Notes 
+>📝 ~~Meeting Notes~~ Work Journal
 
 >> Front End: Peter
 
@@ -115,7 +115,7 @@ Data Manager: Bobby
 
 >>Back End: Hanis
 
->📝Meeting Notes
+>📝 ~~Meeting Notes~~ Work Journal
 
 >> Front End: Peter
 
