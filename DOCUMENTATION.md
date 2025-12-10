@@ -1,1 +1,0 @@
-Each page an d feature in our app has a documentation page.
