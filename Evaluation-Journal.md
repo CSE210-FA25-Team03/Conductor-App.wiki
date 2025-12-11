@@ -56,40 +56,12 @@ Fields in a New Evaluation Note
 ### Sentiment Score
 At the bottom of the form is the Sentiment Score section, which represents the overall evaluation sentiment.
 
-There are two modes:
-
-#### Mode 1: Default (Manual Selection)
-
-The professor directly clicks an emoji-like face:
-
-| Icon | Meaning             |
-|------|----------------------|
-| =D   | Excellent            |
-| -_-  | Neutral              |
-| :[   | Concern / Negative   |
-
-This is a quick evaluation when a holistic score is sufficient.
-
-#### Mode 2: Rubric (Automatic Score Calculation)
-
-Switching to the Rubric tab enables detailed scoring. Categories include:
+Categories include:
 - Independence & Leadership
 - Technical Contributions
 - Teamwork
 
 Each category has a numeric input with up/down arrows to increment or decrement the score, ranging from 1 to 5.
-
-The system then:
-- Automatically calculates Total Score.
-- Automatically selects an emoji sentiment based on score ranges:
-
-| Score Range | Icon |
-|-------------|------|
-| High total (11-15) | =D   |
-| Mid-range (6-10)  | -_-  |
-| Low (0-5)        | :[   |
-
-This ensures consistent grading across all staff.
 
 ### Submitting the Evaluation
 
