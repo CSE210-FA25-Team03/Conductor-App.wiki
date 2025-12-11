@@ -1,79 +1,171 @@
+# Task Tracker
+## Team Task Tracker Documentation
+
+The Task Tracker page allows users to manage project stories and tasks within a sprint-style board. Users can organize work across three stages (To Do, In Progress, Done) and integrate the board with GitHub for synchronization and updates.
+
+The following is a list of all features:
+
+---
+
+### 1. Accessing the Task Tracker
+
+From the Dashboard, click the **Task Tracker** link or icon.  
+This opens the Task Tracker page for the current week.
+
+---
+
+### 2. Page Layout Overview
+
+The Task Tracker page includes the following major sections:
+
+- Page Header & Navigation  
+- GitHub Integration Controls  
+- Story List  
+- Task Board (To Do, In Progress, Done Columns)  
+
+Each section is detailed below.
+
+---
+
+### 3. Page Header & Navigation
+
+Located at the top of the page.
+
+**Components:**
+
+- **Back to Dashboard Button:**  
+  Navigates users back to their respective dashboard based on role.
+
+- **Profile Icon:**  
+  Displays a dropdown with:
+  - Profile – Opens the user profile page  
+  - Log Out – Clears local storage and redirects to the login page  
+
+This header provides quick access to navigation and account controls.
+
+---
+
+### 4. GitHub Integration Controls
+
+Located directly under the page header.
+
+**Buttons Available:**
+
+- **GitHub Config:**  
+  Opens the GitHub Repository Configuration modal.
+
+- **Sync GitHub:**  
+  Used to import and sync tasks from GitHub into the Task Tracker.
+
+- **Update (🔄 Update):**  
+  Pushes task updates from the Task Tracker back to GitHub.
+
+These controls enable two-way communication between the Task Tracker and GitHub.
+
+---
+
+### 7. Issue List
+
+Located on the left side of the board. It displayes all issues that are recorded in github.
+
+**Features:**
+
+- Displays all issues.
 
 
-The Task Tracker page allows users to manage project stories and tasks within a sprint. Users can create, edit, assign, and track tasks across different stages (To Do, In Progress, Done). The Task Tracker integrates with GitHub to sync issues directly into the board.
 
-## Accessing the Task Tracker
+Each issue represents an issue reported on github and it can be assigned to any of the team members.
 
-From the Dashboard, click the **Task Tracker** link or icon. This opens the Task Tracker page for the current week.
+---
 
-## Task Tracker Page Overview
+### 8. Task Board
 
-The page is divided into three main sections:
+Located to the right of the story list.
 
-### 1. Story List
+The task board contains **three task columns**:
 
-* Displays all story points for the current week.
-* Each story represents a group of tasks.
-* The active story’s tasks are shown in the task board.
-* Users can:
+- **To Do** – Tasks not started  
+- **In Progress** – Tasks currently being worked on  
+- **Done** – Completed tasks  
 
-  * Click a story to view its tasks.
-  * Double-click a story name to rename it.
-  * Add a new story point using the **+ New Story Point** button.
+Each column includes:
 
-### 2. Task Board
+- A title label  
+- A list of tasks  
+- A **+ New Task** button  
 
-* Contains three columns:
+---
 
-  * **To Do** – tasks not yet started.
-  * **In Progress** – tasks being worked on.
-  * **Done** – completed tasks.
-* Tasks are displayed as cards with:
+### 9. Task Creation & Management
 
-  * Title
-  * Badge (priority/label)
-  * Due date
-  * Assignee (selectable from team members)
-* Users can:
+**Task Actions:**
 
-  * Add new tasks using **+ New Task** buttons.
-  * Drag and drop tasks between columns.
-  * Edit task fields directly on the card.
-  * Assign tasks to team members.
-  * Completed tasks automatically update their due date to “Completed” when moved to the Done column.
+- **Add Task:** Use **+ New Task** in any column.
+- **Edit Task:** Update fields such as title, labels, due date (logic handled via script).  
+- **Move Tasks:** Tasks can transition between columns (script behavior).  
+- **Assignee:** Assign to specific member  
 
-## Editing and Managing Tasks
+---
 
-* **Add Task** – Click the **+ New Task** button in a column to create a new task.
-* **Edit Task** – Click on a task title, badge, or due date to edit. Changes auto-save on blur.
-* **Assign Task** – Select a team member from the assignee dropdown. Tasks assigned to a member are displayed in bold.
-* **Drag & Drop** – Move tasks between columns to update their status.
+### 10. GitHub Repository Configuration Modal
 
-## Story Management
+Opened via the **GitHub Config** button.
 
-* **Add Story** – Click **+ New Story Point** to create a new story.
-* **Rename Story** – Double-click a story name to rename it. Changes propagate to stored data.
-* **Activate Story** – Click a story to view its tasks in the task board.
+**Configuration Options:**
 
-## Saving and Loading
+#### A. Personal Access Token
+Required for GitHub access (must include `repo` and `read:project`).
 
-* All tasks and stories are saved to the backend via API.
-* Tasks automatically save on edits, reordering, or assignment changes.
-* Tasks and stories are loaded on page load from the API.
+#### B. Option 1: GitHub Organization Project
+- Organization Name  
+- Project Number  
 
-## Back to Dashboard
+#### C. Option 2: Direct Project ID
+- GitHub Project ID  
 
-* The **Back to Dashboard** button redirects users based on their role:
+#### D. Option 3: Repository Issues (Fallback)
+- Repository Owner  
+- Repository Name  
 
-  * Professor → Professor Dashboard
-  * Teaching Assistant → TA Dashboard
-  * Student → Student Dashboard
-  * Team Lead → Team Lead Dashboard
+**Modal Buttons:**
 
-## Key Features
+- **Cancel** – Close modal  
+- **Test Connection** – Validate GitHub credentials  
+- **Save** – Store configuration  
 
-* Organize tasks by story points and progress columns.
-* Add, edit, assign, and complete tasks.
-* Drag-and-drop interface for task status updates.
-* Auto-saving of task and story changes.
-* Role-based dashboard navigation.
+A status message appears after connection checks.
+
+---
+
+### 11. Profile Controls
+
+Located in the top-right corner.
+
+**Dropdown Options:**
+
+- **Profile** – Opens the user’s profile page  
+- **Log Out** – Clears stored session data and redirects to login  
+
+---
+
+### 12. Back to Dashboard Navigation
+
+The **Back to Dashboard** button redirects based on stored user role:
+
+- Professor → Professor Dashboard  
+- Teaching Assistant → TA Dashboard  
+- Student → Student Dashboard  
+- Team Lead → Team Lead Dashboard  
+
+---
+
+### 13. Key Features Summary
+
+- Issue-based task grouping  
+- Three-column task workflow  
+- GitHub integration with:
+  - Config  
+  - Sync  
+  - Update  
+- Role-based dashboard navigation  
+- Profile and logout controls  
