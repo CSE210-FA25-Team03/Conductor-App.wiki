@@ -1,4 +1,5 @@
 # Class Configuration Page  
+
 ## Course Setup & Roster Management (Front-End Documentation)
 
 The **Class Configuration Page** allows professors to upload course rosters and update the course description visible to students.  
