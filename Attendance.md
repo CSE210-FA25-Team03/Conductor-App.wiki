@@ -146,3 +146,59 @@ Attendance sessions and student check-ins are stored in:
 - `attendanceRecords` (mapping session → students present)  
 
 The attendance system can be easily connected to a backend API in future iterations.
+
+# Student View
+
+## 1. Feature Overview
+
+The Student Attendance module allows students to submit attendance codes provided during class meetings or team meetings. Students can enter the provided code in the sidebar interface and view their personal attendance history for both class meetings and team meetings.
+
+## 2. Navigation Flow
+### Submit Attendance
+
+From the Student Dashboard, students can click the "Submit Attendance" button to open a right-side sliding sidebar where they can enter attendance codes.
+
+### View Attendance
+
+From the Student Dashboard, students can click the "View Attendance" button to open a right-side sliding sidebar where they can view their attendance plots and statistics for their team if they are team leaders.
+
+## 3. Attendance Submission Sidebar
+
+When the student clicks Submit Attendance, a sidebar appears from the right side of the screen. The rest of the dashboard is blurred for focus.
+
+The sidebar contains three main components:
+
+### A. Class Meeting Attendance
+
+For attendance codes announced by the professor.
+
+Fields:
+- Input: “Enter class code…”
+- Submit button
+
+Functionality:
+- Student enters the code shown in class.
+- System validates the code (e.g., active status, matching session).
+
+Upon success, attendance is recorded for that session.
+
+### B. Team Meeting Attendance
+
+For codes provided by team leads during team meetings.
+
+Fields:
+- Input: “Enter team code…”
+- Submit button
+
+Functionality:
+- Works similarly to class meeting attendance but linked to team-level sessions.
+
+### C. Your Attendance Record
+
+This section displays the student’s attendance history.
+
+Two categories:
+- Class Meeting Attendance
+- Team Meeting Attendance
+
+For each category, the sidebar displays session and status. If attendance history cannot be loaded, the system displays an error message: “Failed to load attendance history.” 
