@@ -43,8 +43,7 @@ The New Eval Note panel is located on the right side of the page. This is where 
 
 Fields in a New Evaluation Note
 - To
-- Time / Date
-  - Auto-filled timestamp, cannot be manually edited.
+- Week Number
 - Private Notes
   - Visible only to instructors and TAs.
   - Used for sensitive observations or internal concerns.
