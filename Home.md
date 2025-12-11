@@ -1,1 +1,1 @@
-<img width="1433" height="605" alt="{EC001A7C-EE93-4E56-A3A1-CD1E4E398F64}" src="https://github.com/user-attachments/assets/60b32c68-2046-4a7d-985b-c6e089562b1d" />
+This Wiki will contain a comprehensive description of all features in the Conductor App, including role-based dashboards, workflows, data structures, permissions, and integrations. Each section will detail the purpose, user interactions, system behavior, and edge-case considerations to provide a full technical overview for all roles. 
